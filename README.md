@@ -13,6 +13,12 @@ Stellamem 是一个**本地优先、可审计的 AI 长期记忆治理层**。
 它让 AI 的长期记忆可以被**查看、溯源、版本化、复核、回滚** —— 而不是变成一个不可见的黑箱。
 
 <p align="center">
+  <a href="docs/assets/stellamem-promo.mp4"><img src="docs/assets/stellamem-promo-poster.jpg" alt="Stellamem 宣传短片（28 秒）" width="420"></a>
+</p>
+
+<p align="center">▶ <a href="docs/assets/stellamem-promo.mp4">观看宣传短片（28 秒）</a>：昨天刚告诉 AI 的事，今天又忘了？Stellamem 让每个 AI 真正记住你——记住该记的，挡住不该记的。</p>
+
+<p align="center">
   <b>✅ v0.4.0 通用客户端版本</b> ·
   🌐 任何 MCP / HTTP 客户端都能接 ·
   🖥️ 生产部署：DSH 桌面助手 ·
